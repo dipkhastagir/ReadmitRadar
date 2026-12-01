@@ -1,0 +1,8 @@
+Feature,Missing (%),Readmit | missing (%),Readmit | present (%),Chi2,p-value,Decision
+weight,96.016,8.892,10.868,12.561,0.0,Drop
+medical_specialty,48.074,9.227,8.733,5.171,0.023,"Keep, 'Missing' as category"
+payer_code,43.467,9.893,8.261,55.873,0.0,Drop
+race,2.741,7.351,9.016,6.129,0.013,"Keep, 'Missing' as category"
+diag_3,1.749,4.984,9.042,23.756,0.0,Grouped into 'Other' chapter
+diag_2,0.419,4.437,8.99,6.859,0.009,Grouped into 'Other' chapter
+diag_1,0.014,20.0,8.969,0.445,0.505,Grouped into 'Other' chapter

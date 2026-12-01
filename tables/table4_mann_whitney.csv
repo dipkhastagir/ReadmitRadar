@@ -1,0 +1,9 @@
+Feature,Median | readmitted,Median | not,Mean | readmitted,Mean | not,U,p-value,Rank-biserial r,Significant (Bonferroni)
+time_in_hospital,4.0,3.0,4.7972,4.2216,223874549.5,0.0,0.1199,Yes
+number_inpatient,0.0,0.0,0.3688,0.1573,219014651.0,0.0,0.0956,Yes
+num_medications,15.0,14.0,16.6258,15.5706,217125457.5,0.0,0.0861,Yes
+number_diagnoses,8.0,8.0,7.5131,7.1952,216462658.0,0.0,0.0828,Yes
+num_lab_procedures,46.0,44.0,44.9154,42.6751,213030769.0,0.0,0.0656,Yes
+number_emergency,0.0,0.0,0.1498,0.0994,205432141.0,0.0,0.0276,Yes
+number_outpatient,0.0,0.0,0.3084,0.2767,203712923.0,0.0,0.019,Yes
+num_procedures,1.0,1.0,1.4247,1.4256,201258335.0,0.3527,0.0067,No

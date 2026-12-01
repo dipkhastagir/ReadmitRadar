@@ -1,0 +1,4 @@
+Stage,Encounters,Patients,30-day readmission (%)
+All encounters,101766,71518,11.16
+First encounter per patient,71518,71518,8.8
+Excluding death / hospice discharges,69973,69973,8.97

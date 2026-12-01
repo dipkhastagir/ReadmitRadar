@@ -1,0 +1,8 @@
+Feature,Definition
+prior_utilization,Outpatient + emergency + inpatient visits in prior year
+n_meds_active,Number of diabetes drugs prescribed at discharge
+n_med_changes,Number of diabetes drugs whose dose was changed
+a1c_tested,Whether HbA1c was measured during the stay
+age_years,Midpoint of the 10-year age band
+diag_*_group,ICD-9 codes grouped into 9 clinical chapters (Strack et al.)
+specialty,"Top-10 admitting specialties, rest pooled as Other / Missing"

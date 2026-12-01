@@ -1,0 +1,16 @@
+Feature,Type,Univariate test AUC,Flag
+discharge_disposition_id,categorical,0.5908,OK
+time_in_hospital,numeric,0.5503,OK
+number_inpatient,numeric,0.5475,OK
+prior_utilization,numeric,0.5472,OK
+age_years,numeric,0.545,OK
+number_diagnoses,numeric,0.5438,OK
+num_medications,numeric,0.5398,OK
+num_lab_procedures,numeric,0.5375,OK
+diag_1_group,categorical,0.5329,OK
+insulin,categorical,0.523,OK
+diabetesMed,categorical,0.5228,OK
+specialty,categorical,0.5216,OK
+diag_3_group,categorical,0.5208,OK
+admission_type_id,categorical,0.5127,OK
+diag_2_group,categorical,0.5124,OK

@@ -1,0 +1,10 @@
+Compared with,ΔAUC (final − model),DeLong z,DeLong p,McNemar χ² @10%,McNemar p,Better at α=0.05
+XGBoost,0.0024,1.1051,0.2691,0.8855,0.3467,No
+Hist. Gradient Boosting,0.0046,1.8091,0.0704,0.0172,0.8957,No
+Random Forest,0.0037,1.3685,0.1712,0.7409,0.3894,No
+Extra Trees,0.008,1.9881,0.0468,1.2491,0.2637,Yes
+MLP,0.0089,2.4511,0.0142,2.976,0.0845,Yes
+Logistic Regression,0.008,2.1835,0.029,1.375,0.241,Yes
+Decision Tree,0.0396,6.7639,0.0,123.7716,0.0,Yes
+k-Nearest Neighbours,0.0615,8.215,0.0,12.0151,0.0005,Yes
+Gaussian Naive Bayes,0.0466,6.6777,0.0,15.9003,0.0001,Yes

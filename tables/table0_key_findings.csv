@@ -1,0 +1,10 @@
+Finding,Result
+Analytic cohort,"69,973 patients, 8.97% readmitted within 30 days"
+Best benchmark model (test AUC-PR),"XGBoost: AUC-ROC 0.652, AUC-PR 0.181"
+Final model (tuned XGBoost + isotonic),"AUC-ROC 0.655 (0.639–0.671), AUC-PR 0.187"
+Calibration (Brier / ECE),0.0785 / 0.0066
+At 10% follow-up capacity,"captures 23.9% of readmissions, lift 2.39x, NNS 4.7"
+At 20% follow-up capacity,"captures 38.4% of readmissions, lift 1.92x, NNS 5.8"
+Best imbalance strategy (CV AUC-PR),No adjustment
+Top SHAP drivers,"discharge_disposition_id, number_inpatient, diag_1_group, time_in_hospital, age_years"
+Largest subgroup recall gap,age_band = 40–59 (-0.085)

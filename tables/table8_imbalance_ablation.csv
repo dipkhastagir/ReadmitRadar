@@ -1,0 +1,5 @@
+Strategy,CV AUC-ROC,CV AUC-PR,CV Brier
+No adjustment,0.6558 ± 0.0047,0.1788 ± 0.0029,0.0788
+Class weighting,0.6542 ± 0.0034,0.1743 ± 0.0020,0.2173
+Random undersampling,0.6488 ± 0.0039,0.1631 ± 0.0022,0.2316
+SMOTE,0.6315 ± 0.0087,0.1587 ± 0.0054,0.0815
